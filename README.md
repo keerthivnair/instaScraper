@@ -152,7 +152,7 @@ The script produces four primary persistent files, plus one master consolidated 
 
 ### 1. `instagram_posts.csv` & `instagram_posts.jsonl`
 Contains parent metadata for the political posts collected:
-- `post_id`: Stable hashed identifier.
+- `post_id`:  hashed identifier.
 - `post_url`: Direct URL to the post.
 - `account`: Poster's handle.
 - `likes`: Numeric like count.
@@ -246,4 +246,4 @@ git push -u origin main
 ```
 
 ---
-*Created for the 2026 Tamil Nadu Elections & Social Media Political Analysis Project.*
+
