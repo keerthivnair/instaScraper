@@ -1,0 +1,17 @@
+# Ignore all scraped datasets and databases
+instagram_posts.csv
+instagram_posts.jsonl
+instagram_comments.csv
+instagram_comments.jsonl
+instagram_data.json
+
+# Ignore temporary run configuration states and checkpoints
+scraper_checkpoint.json
+
+# Ignore Python compiler caches
+__pycache__/
+
+# Ignore virtual environments
+venv/
+.env
+.DS_Store
